@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "proyecto1 arbol binario de busqueda/1.0.0": {
+        "runtime": {
+          "proyecto1 arbol binario de busqueda.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "proyecto1 arbol binario de busqueda/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

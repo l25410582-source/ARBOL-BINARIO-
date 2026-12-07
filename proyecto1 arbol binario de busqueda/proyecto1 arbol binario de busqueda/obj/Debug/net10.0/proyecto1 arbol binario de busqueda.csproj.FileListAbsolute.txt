@@ -1,0 +1,15 @@
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\bin\Debug\net10.0\proyecto1 arbol binario de busqueda.exe
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\bin\Debug\net10.0\proyecto1 arbol binario de busqueda.deps.json
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\bin\Debug\net10.0\proyecto1 arbol binario de busqueda.runtimeconfig.json
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\bin\Debug\net10.0\proyecto1 arbol binario de busqueda.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\bin\Debug\net10.0\proyecto1 arbol binario de busqueda.pdb
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto1 arbol binario de busqueda.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto1 arbol binario de busqueda.AssemblyInfoInputs.cache
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto1 arbol binario de busqueda.AssemblyInfo.cs
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto1 arbol binario de busqueda.csproj.CoreCompileInputs.cache
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto1 arbol binario de busqueda.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\refint\proyecto1 arbol binario de busqueda.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto1 arbol binario de busqueda.pdb
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto1 arbol binario de busqueda.genruntimeconfig.cache
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\ref\proyecto1 arbol binario de busqueda.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\proyecto1 arbol binario de busqueda\proyecto1 arbol binario de busqueda\obj\Debug\net10.0\proyecto.66891279.Up2Date

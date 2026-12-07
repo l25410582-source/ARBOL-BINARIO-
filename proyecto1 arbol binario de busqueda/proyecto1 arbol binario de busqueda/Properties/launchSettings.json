@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "proyecto1 arbol binario de busqueda": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

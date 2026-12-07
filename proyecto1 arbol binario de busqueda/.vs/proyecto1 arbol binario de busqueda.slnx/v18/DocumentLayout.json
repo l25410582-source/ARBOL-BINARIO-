@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\emida\\OneDrive\\Documentos\\arbol binarios\\proyecto1 arbol binario de busqueda\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{77614A04-011C-70FA-545B-2EC3CC19FF92}|proyecto1 arbol binario de busqueda\\proyecto1 arbol binario de busqueda.csproj|c:\\users\\emida\\onedrive\\documentos\\arbol binarios\\proyecto1 arbol binario de busqueda\\proyecto1 arbol binario de busqueda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{77614A04-011C-70FA-545B-2EC3CC19FF92}|proyecto1 arbol binario de busqueda\\proyecto1 arbol binario de busqueda.csproj|solutionrelative:proyecto1 arbol binario de busqueda\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\emida\\OneDrive\\Documentos\\arbol binarios\\proyecto1 arbol binario de busqueda\\proyecto1 arbol binario de busqueda\\Program.cs",
+              "RelativeDocumentMoniker": "proyecto1 arbol binario de busqueda\\Program.cs",
+              "ToolTip": "C:\\Users\\emida\\OneDrive\\Documentos\\arbol binarios\\proyecto1 arbol binario de busqueda\\proyecto1 arbol binario de busqueda\\Program.cs",
+              "RelativeToolTip": "proyecto1 arbol binario de busqueda\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T17:20:25.225Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
