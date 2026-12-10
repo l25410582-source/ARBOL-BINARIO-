@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "grafodijkstra": {
+      "commandName": "Project"
+    },
+    "Container (Dockerfile)": {
+      "commandName": "Docker"
+    }
+  }
+}

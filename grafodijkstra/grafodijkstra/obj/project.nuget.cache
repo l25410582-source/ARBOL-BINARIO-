@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "/zyUkfg5TSk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\emida\\OneDrive\\Documentos\\arbol binarios\\grafodijkstra\\grafodijkstra\\grafodijkstra.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\emida\\.nuget\\packages\\microsoft.visualstudio.azure.containers.tools.targets\\1.24.2-preview.1\\microsoft.visualstudio.azure.containers.tools.targets.1.24.2-preview.1.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,16 @@
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\bin\Debug\net10.0\grafodijkstra.exe
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\bin\Debug\net10.0\grafodijkstra.deps.json
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\bin\Debug\net10.0\grafodijkstra.runtimeconfig.json
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\bin\Debug\net10.0\grafodijkstra.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\bin\Debug\net10.0\grafodijkstra.pdb
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.AssemblyInfoInputs.cache
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.AssemblyInfo.cs
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.csproj.CoreCompileInputs.cache
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.sourcelink.json
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\refint\grafodijkstra.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.pdb
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodijkstra.genruntimeconfig.cache
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\ref\grafodijkstra.dll
+C:\Users\emida\OneDrive\Documentos\arbol binarios\grafodijkstra\grafodijkstra\obj\Debug\net10.0\grafodij.BD358552.Up2Date
